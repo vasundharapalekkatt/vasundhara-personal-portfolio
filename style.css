@@ -1,0 +1,325 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Libertinus Sans", sans-serif;
+    font-size: 13px;
+    background-color: black;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin: 40px;
+}
+
+.lists{
+    list-style: none;
+    display: inline;
+    margin: 0px 20px;
+   
+
+}
+
+.homepage{
+    text-decoration: none;
+    font-weight: 500;
+    color: white;
+
+}
+.homepage:hover{
+    text-decoration: underline;
+    color: brown;
+}
+
+#body-portfolio{
+    padding-bottom: 220px;
+}
+
+.bodycontents{
+    margin: 13px 0px 0px 25px;
+}
+#name{
+    font-family: "Playfair Display", serif;
+    font-size: 50px;
+    color: white;
+    
+}
+.smalldesc{
+    margin-top: 20px;
+    line-height: 30px;
+    font-family: "Libertinus Serif", serif;
+    font-size: 20px;
+    color: white;
+}
+#button{
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    padding: 5px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-top: 20px;
+}
+#button:hover{
+    color: black;
+    background-color: gold;
+}
+
+
+.abouthead{
+    text-align: center;
+}
+
+.heading{
+    font-size: 30px;
+    color: gold;
+    margin-top: 120px;
+}
+.abtbody{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+}
+#picture{
+    border-radius: 20px;
+}
+.abtdescription{
+    font-size: 30px;
+    text-align: justify;
+    color: white;
+    font-family: "Cormorant", serif;
+}
+.details{
+    margin-top: 1.3rem;
+}
+.mydetails{
+    margin-bottom: 10px;
+}
+
+.mydetails>span{
+    margin-left: 1rem;
+}
+#sills-portfolio{
+     margin: 8% 0px 0px 8%;
+
+}
+
+.aboutskills{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+    gap: 2rem;
+    margin-top: 30px;
+}
+
+.bar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+        padding: 1rem 0px;
+    }
+.barname,.barpercent{
+    font-weight: 50px;
+    font-size: 1.3rem;
+    color: white;
+
+}
+.base{
+    width: 100%;
+    height: 0.5rem;
+    background-color: gray;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0px;
+    margin-top: 10px;
+}
+
+.htmlbar{
+    background-color: green;
+    width: 90%;
+}
+
+.cssbar{
+     background-color: green;
+    width: 93%;
+}
+.javascriptbar{
+     background-color: green;
+    width: 93%;
+}
+
+.mysqlbar{
+     background-color: green;
+    width: 98%;
+}
+
+
+
+.skillimages{
+    width: 100%;
+    opacity: 0.5;
+    
+}
+
+.contactform {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px auto;
+    width: 300px;
+    gap: 15px;
+}
+
+.contactform input,
+.contactform button {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    color: white; 
+}
+
+.contactform input:focus {
+    border-color: #ffd700; 
+}
+
+.contactform button {
+    background-color: #ffd700;
+    color: rgb(8, 6, 6);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contactform button:hover {
+    background-color: #e0c200;
+}
+
+
+.myicons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+.icons{
+  /*  border: solid; */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 1px;
+}
+
+.specify{
+    color: white;
+    font-size: 1.3rem;
+}
+
+.icons:hover{
+    background-image: linear-gradient(to bottom right, rgb(239, 237, 246), rgb(240, 233, 30), rgb(6, 6, 6));
+}
+
+footer{
+    margin-top: 5%; 
+    
+}
+
+#copyright{
+    text-align: center;
+    font-weight: 600;
+    color: white;
+}
+
+.top{
+    
+    float: right; 
+    margin: -10px 10px 10px 0px; 
+}
+
+.left {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; 
+    padding-top: 10px;
+    color: white;
+}
+.left > div {
+    flex: 1; 
+    min-width: 150px;
+}
+
+
+.logo{
+    width:20%;
+    padding-top: 10px;
+    float: left;
+}
+.left1{
+    
+    width: 20%;
+     padding-top: 10px;
+    float: left;
+    color: white;
+}
+
+.left2{
+    width: 20%;
+     padding-top: 10px;
+    float: left;
+        color: white;
+
+}
+.left3{
+    width: 20%;
+     padding-top: 10px;
+    float: left;
+        color: white;
+
+}
+
+.left4{
+    width: 20%;
+     padding-top: 10px;
+    float: left;
+        color: white;
+
+
+}
+img{
+    margin-left: 10px;
+}
+.label{
+    background: gray;
+    width: 100%;
+    height: 50px;
+}
+.icons{
+    text-align: center;
+}
+
+@media print {
+  .left,
+  .label {
+    background-color: gray !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+html{
+scroll-behavior: smooth;
+}
